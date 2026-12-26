@@ -1,10 +1,20 @@
 {
-  "name": "Amin Norollah - Senior Full-Stack Engineer",
-  "short_name": "Amin Norollah",
-  "description": "Scalable APIs, integrations and web platforms across fintech, SaaS, identity and industrial monitoring.",
+  "name": "Amin Norollah",
+  "short_name": "Norollah",
   "start_url": "/",
-  "display": "standalone",
-  "background_color": "#08060c",
-  "theme_color": "#08060c",
-  "icons": [{ "src": "favicon.ico", "sizes": "48x48", "type": "image/x-icon" }]
+  "display": "browser",
+  "background_color": "#e8e8e4",
+  "theme_color": "#e8e8e4",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
